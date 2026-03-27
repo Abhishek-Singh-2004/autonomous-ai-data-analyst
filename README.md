@@ -9,7 +9,7 @@ This project demonstrates how Large Language Models (LLMs) can be integrated wit
 
 ---
 
-App Link : https://autonomous-ai-data-analyst-ep9gqcryezicdm5nrjmiow.streamlit.app/
+App Link : https://autonomous-ai-data-analyst-b66rtnyv6kzoaa3seqn6uv.streamlit.app/
 
 ## Features
 
